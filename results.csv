@@ -1,0 +1,4 @@
+model,acc,size_mb,ms_per_image
+resnet18,85.2,44.7,15.2
+mobilenet_v3,84.2,6.1,42.2
+efficientnet_b0,86.9,16.1,129.1
